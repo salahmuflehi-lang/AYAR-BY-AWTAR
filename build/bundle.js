@@ -1,0 +1,2 @@
+const{buildSync}=require('esbuild'),fs=require('fs');const r=buildSync({entryPoints:['src/app.js'],bundle:true,minify:true,write:false,format:'iife',loader:{'.webp':'dataurl','.bin':'binary'},logLevel:'warning'});
+const js=r.outputFiles[0].text.replace(/<\/script/g,'<\\/script');fs.writeFileSync('dist/al-safa-119.html',fs.readFileSync('src/index.html','utf8').replace('/*APP*/',()=>js));console.log('dist',(fs.statSync('dist/al-safa-119.html').size/1e6).toFixed(1)+'MB');

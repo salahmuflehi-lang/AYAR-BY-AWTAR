@@ -1,0 +1,14 @@
+node_modules/
+refs/
+build/*.out.js
+build/shots/
+build/chk/
+build/*.png
+build/bad.js
+build/cost.js
+build/dbg.js
+build/nan.js
+build/t.js
+build/new_*.js
+build/final.py
+build/*.json

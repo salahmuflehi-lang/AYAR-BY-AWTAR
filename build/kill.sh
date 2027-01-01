@@ -1,0 +1,1 @@
+powershell -NoProfile -Command "Get-CimInstance Win32_Process -Filter \"Name='chrome.exe'\" | ? { \$_.CommandLine -like '*rtprof*' } | % { Stop-Process -Id \$_.ProcessId -Force -ErrorAction SilentlyContinue }"
