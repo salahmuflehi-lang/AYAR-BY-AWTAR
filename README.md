@@ -3,7 +3,9 @@
 An eye-level walk through the whole building, in the browser: street, entrance lobby, lifts and stairs,
 four floors of six flats, two roof villas with terraces, and the roof.
 
-**To view it:** open `dist/al-safa-119.html` in Chrome or Edge. It is one self-contained file and works offline.
+**View it online:** https://salahmuflehi-lang.github.io/AYAR-BY-AWTAR/
+
+**Or offline:** open `dist/al-safa-119.html` in Chrome or Edge. It is one self-contained file and works offline.
 
 | Do | How |
 |---|---|
